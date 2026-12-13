@@ -1,0 +1,1 @@
+package com.campus.placement.entity;

@@ -1,0 +1,8 @@
+fastapi
+python-multipart
+uvicorn[standard]
+pymupdf
+chromadb
+httpx
+python-dotenv
+
